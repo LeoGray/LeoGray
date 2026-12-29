@@ -10,7 +10,8 @@
 
 ### Repos I've Contributed To
 <!-- BEGIN:contributed -->
-| No.   | Name | Stars | First PR | Last PR | PR Count |
-|-------|------|-------|----------|---------|----------|
-| Total |      |       |          |         | 0        |
+| No.   | Name                                                        | Stars | First PR                                                   | Last PR                                                     | PR Count                                                                     |
+|-------|-------------------------------------------------------------|-------|------------------------------------------------------------|-------------------------------------------------------------|------------------------------------------------------------------------------|
+| 1     | [badships/photosend](https://github.com/badships/photosend) | 0     | [2026-12-29](https://github.com/badships/photosend/pull/1) | [2026-12-29](https://github.com/badships/photosend/pull/14) | [14](https://github.com/badships/photosend/pulls?q=is%3Apr+author%3ALeoGray) |
+| Total |                                                             |       |                                                            |                                                             | 14                                                                           |
 <!-- END:contributed -->
