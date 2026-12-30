@@ -12,6 +12,6 @@
 <!-- BEGIN:contributed -->
 | No.   | Name                                                        | Stars | First PR                                                   | Last PR                                                     | PR Count                                                                     |
 |-------|-------------------------------------------------------------|-------|------------------------------------------------------------|-------------------------------------------------------------|------------------------------------------------------------------------------|
-| 1     | [badships/photosend](https://github.com/badships/photosend) | 0     | [2026-12-29](https://github.com/badships/photosend/pull/1) | [2026-12-29](https://github.com/badships/photosend/pull/14) | [14](https://github.com/badships/photosend/pulls?q=is%3Apr+author%3ALeoGray) |
-| Total |                                                             |       |                                                            |                                                             | 14                                                                           |
+| 1     | [badships/photosend](https://github.com/badships/photosend) | 0     | [2026-12-29](https://github.com/badships/photosend/pull/1) | [2026-12-30](https://github.com/badships/photosend/pull/18) | [18](https://github.com/badships/photosend/pulls?q=is%3Apr+author%3ALeoGray) |
+| Total |                                                             |       |                                                            |                                                             | 18                                                                           |
 <!-- END:contributed -->
